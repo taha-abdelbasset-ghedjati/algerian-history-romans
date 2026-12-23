@@ -44,7 +44,7 @@ These failures damaged Rome's reputation and showed that the conflict would not 
 
 ## 5. The Defeat and Capture of Jugurtha
 
-n 109 BC, the Roman Senate appointed Quintus Caecilius Metellus to take command of the campaign against Jugurtha. One of his first priorities was to restore discipline among the Roman soldiers, whose morale had been weakened by previous failures. Metellus then launched a new military campaign in Numidia, winning several battles and capturing important towns. One of his main victories took place near the Muthul River, where his forces defeated Jugurtha's army. However, the Roman commander failed to bring the war to an end, as Jugurtha continued to resist and relied on his knowledge of the local territory.
+In 109 BC, the Roman Senate appointed Quintus Caecilius Metellus to take command of the campaign against Jugurtha. One of his first priorities was to restore discipline among the Roman soldiers, whose morale had been weakened by previous failures. Metellus then launched a new military campaign in Numidia, winning several battles and capturing important towns. One of his main victories took place near the Muthul River, where his forces defeated Jugurtha's army. However, the Roman commander failed to bring the war to an end, as Jugurtha continued to resist and relied on his knowledge of the local territory.
 
 In 107 BC, Gaius Marius became consul and replaced Metellus as commander of the Roman army. He continued the military campaign and attacked several Numidian strongholds, including Capsa, an important city under Jugurtha's control. Marius achieved further victories and weakened the Numidian king's position. However, Jugurtha remained difficult to defeat, and the war continued despite the Roman advances.
 
