@@ -3,6 +3,9 @@ Roman & Vandal Africa
 About the Project
 
 This project explores the history of Roman and Vandal Africa, focusing on the territory of modern-day Algeria.
+
+Maintainer:
+
 Team Members
 
     Student 1: Megari Mahdi
