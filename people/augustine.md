@@ -29,5 +29,30 @@ The first of two major controversies that he faced dealt with the issue of readm
 The second controversy of Saint Augustine was the Pelagian Controversy, which involved a debate between Augustine and a British monk named Pelagius. Pelagius believed that human being could choose between good and evil, that they could live a rightous lives through their own free will and efforts.
 Given that Augustine still had quite a bit of guilt for the sins of his past life, his perspective on the human condition was not this optimistic. Because of the stain of original sin, a concept that he is credited with developing, each and every human suffers from what is called concupiscence, a distortion of human desire for what is not good. While God created human as reasonable beings, their carnal natures blind them, leaving them unable to fully choose what is right. So St. Augustine believed that human need God's grace for salvation.
 
+Beyond those controversies, St. Augustine served as a faithful priest, making major contribution to the church in the field of creation, just war theory, free will, eschatology, and scripture, and ultimately receiving the much-deserved title, Doctor of Grace.
 
+His City of God compares the Roman, earthly city to the eschatological reality of the heavenly city yet to come, and his personal memoir, Confessions. Augustine learned that nothing could satisfy him from the outside world, only God, “Our souls are restless until they rest in You, Lord.”
 
+## Key Dates
+
+ - **354 AD:** Birth of St. Augustine in the 13th of november.
+ - **386 AD:** Conversion to Christianity.
+ - **387 AD:** His Baptism of by St. Ambrose.
+ - **391 AD:** Ordained as a priest in Hippo Regius(Annaba).
+ - **395-396 AD:** Became bishop of Hippo.
+ - **397-401 AD:** Wrote Confessions(His spiritual autobiography).
+ - **430 AD:** His Death in Hippo in the hand of the vandals.
+
+## Legacy
+
+ Born in Algeria, he left a remarkable philosophical, religious and cultural legacy. His ideas influenced the world, while the historical sites connected to his life remain an important part of Algeria's heritage. He reminds us that Algeria has played an important role in the history of philosophy and civilization."
+
+ ## Sources
+
+ - History of St. Augustine | Bill Petro, https://billpetro.com/history-of-st-augustine/
+
+ - St. Augustine - FaithND, https://faith.nd.edu/saint/st-augustine/
+
+ - My Catholic life!, https://mycatholic.life/saints/saints-of-the-liturgical-year/august-28st-augustine-of-hippo/
+
+ - CATHOLIC ENCYCLOPEDIA: St. Augustine of Hippo, https://www.newadvent.org/cathen/02084a.htm
