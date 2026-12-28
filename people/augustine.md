@@ -23,3 +23,11 @@ But shortly after his baptism, he travelled to Hippo (modern Annaba) to recruit 
 
 Instead of livng a life, studying and praying with no controversy, the church was i turmoil, and he was too gifted to not get involved.
 
+The first of two major controversies that he faced dealt with the issue of readmitting Christians that had sinned mortally, particularly those who had abandoned the faith due to persecution.Under the rule of the Emperor Diocletian( Roman emperor who ruled from 284 to 305 CE), some priests and bishops had handed over the scriptures of the Church and fled for their lives.After things were safe, some tried to come back, wanting to serve again as leaders, but Donatus Magnus and his followers, called Donatists, rejected them.Their sins removed them from the body of Christ, and so they needed to be rebaptized. But what Augustine rightly points out, is that it is not the faith or power of the minister that effects the sacrament, but the faith and power of God.Even if the minister is in a state of mortal sin, the sacraments are still valid. Given the priest abuse crisis in the Catholic Church, this is good news for everyone.
+
+
+The second controversy of Saint Augustine was the Pelagian Controversy, which involved a debate between Augustine and a British monk named Pelagius. Pelagius believed that human being could choose between good and evil, that they could live a rightous lives through their own free will and efforts.
+Given that Augustine still had quite a bit of guilt for the sins of his past life, his perspective on the human condition was not this optimistic. Because of the stain of original sin, a concept that he is credited with developing, each and every human suffers from what is called concupiscence, a distortion of human desire for what is not good. While God created human as reasonable beings, their carnal natures blind them, leaving them unable to fully choose what is right. So St. Augustine believed that human need God's grace for salvation.
+
+
+
